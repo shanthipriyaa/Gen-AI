@@ -1,0 +1,16 @@
+
+    This is a sample knowledge base document.
+    It contains information about customer service procedures.
+    
+    When a customer asks about refunds, follow these steps:
+    1. Check the purchase date
+    2. Verify the refund policy applies
+    3. Process the refund if eligible
+    
+    For technical issues:
+    1. Ask the customer to restart their device
+    2. Clear the browser cache
+    3. Try again
+    
+    Escalate to supervisor if the issue persists after these steps.
+    

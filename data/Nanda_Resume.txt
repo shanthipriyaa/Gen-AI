@@ -1,0 +1,40 @@
+AMBURE NANDA KISHORE
+SUMMARY
+Aspiring software developer with expertise in web development, data analysis, and competitive
+programming. Passionate about building innovative solutions and mastering new technologies to
+solve real-world challenges.
+PROJECTS
+Using Reactjs for Front End
+Backend Using SQL and XAMPP
+Using Ecllipse IDE, ApacheT O - D O  L i s t ( F u l l  S t a c k ) F e b  -  2 0 2 5
+F a k e  U R L  D e t e c t i o n
+Implemented a Python-based Fake URL Detection system using multiple
+    libraries for dataset analysis and URL classification and Pattern matching.
+It Detects fake URL’s from Data set’sN o v  -  2 0 2 4•+91  9642549690 • nandakishore9398@gmail.com
+EDUCATION
+B - T e c h  C S E ( A r t i f i c i a l  i n t e l l i g e n c e  M e c h i n e  L e a r n i n g )  
+Marri Laxman Reddy Institute Of Technology and Management
+8.3 CGPA
+Specialization in AI & ML  2 0 2 2  -  2 0 2 6
+S S C  -  P a n c h a v a t i  v i d y a l a y a - M A H A B U B U N A G A R
+Percentage - 100%2 0 1 9  -  2 0 2 0I n t e r m e d i a t e -   P r a t i b a  J u n i o r  C o l l o g e ( M A H A B U B N A G A R )
+Percentage - 80.9% 2 0 2 0  -  2 0 2 2
+Programming Languages: Python, SQL, Java , C ,C++
+Web Development: HTML, CSS, JavaScript, React 
+Data Analysis Tools: VS Code, Google Collab, PowerBI Technical SkillsADDITIONAL INFORMATION
+L a n g u a g e s  K n o w n  : Telugu ,English, Marathi , Hindi
+Interests :  Web Development , App Development , Cyber Security
+SOCIAL LINKS :
+Github -  https://github.com/Nanda2168
+Leetcode - https://leetcode.com/u/guFmCkyEqm/
+Hackerrank - https://www.hackerrank.com/profile/Nanda2168
+https://www.linkedin.com/in/nandakishore939/Certifications: 
+Java Basics(Hacker Rank)
+Full Stack Developer by Meta (Coursera)
+Cybersecurity Analyst By Forage 
+Awards/Activities:
+Team lead for public relations in IIC club
+Participated in Multiple Hackathons
+Volunteer for T consult by T HUB
+ Participated in Technical and Non Technical events
+Volunteer for Digital Yatra by T HUB

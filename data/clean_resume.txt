@@ -1,0 +1,45 @@
+AMBURE NANDA KISHORE
+
+SUMMARY
+Aspiring software developer with expertise in web development, data analysis, and competitive programming. 
+Passionate about building innovative solutions and mastering new technologies to solve real-world challenges.
+
+CONTACT INFORMATION
+Phone: 919642549690
+Email: nandakishore9398@gmail.com
+
+EDUCATION
+B-Tech CSE Artificial Intelligence Machine Learning
+Marri Laxman Reddy Institute Of Technology and Management
+CGPA: 8.3
+Specialization in AI ML
+Duration: 2022 - 2026
+
+Intermediate - Pratiba Junior College MAHABUBNAGAR
+Percentage: 80%
+Duration: 2019 - 2020
+
+SSC - Panchavati Vidyalaya MAHABUBUNAGAR  
+Percentage: 100%
+Duration: 2019 - 2020
+
+PROJECTS
+
+TO-DO List Full Stack (Feb 2025)
+- Using React.js for Front End
+- Backend Using SQL and XAMPP
+- Using Eclipse IDE, Apache
+
+Fake URL Detection (Nov 2024)
+- Implemented a Python-based Fake URL Detection system
+- Using multiple libraries for dataset analysis and URL classification
+- Pattern matching techniques
+- Detects fake URLs from datasets
+
+TECHNICAL SKILLS
+- Programming Languages: Python, Java, JavaScript
+- Web Development: React.js, HTML, CSS
+- Database: SQL, XAMPP
+- Tools: Eclipse IDE, Apache
+- Specialization: Artificial Intelligence, Machine Learning
+- Other: Data Analysis, Competitive Programming
